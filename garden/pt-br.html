@@ -11,7 +11,7 @@
   <meta property="og:type" content="website"><meta property="og:locale" content="pt_BR">
   <meta property="og:image" content="assets/images/moss.webp">
   <link rel="icon" href="assets/images/tomesi-mark.png">
-  <link rel="stylesheet" href="style.css"><script type="application/json" id="site-i18n">{"language": "Idioma", "pause": "Pausa", "animate": "Animar", "pauseLabel": "Pausar as animações", "animateLabel": "Ativar as animações", "scene": "Captura do jogo: {name}", "greeting": "Tomesi está feliz em ver você.", "download": "Baixar na App Store", "clearing": "A mesa espera por você debaixo da cerejeira. As pétalas coletadas fazem seu jardim crescer.", "veranda": "Chá, um bonsai e um pequeno companheiro: crie seu cantinho preferido na frente da casa.", "moss": "Folhas embaladas pelo vento, pássaros ao longe e um lugar para Tomesi.", "mascot": "Tomesi com o seu quimono florido", "places": {"clearing": ["A clareira", "A mesa espera por você debaixo da cerejeira. As pétalas coletadas fazem seu jardim crescer."], "pond": ["O lago", "As carpas koi nadam devagar. Os elementos que você acrescenta ao lago atraem novos visitantes."], "veranda": ["A varanda", "Chá, um bonsai e um pequeno companheiro: crie seu cantinho preferido na frente da casa."], "moss": ["O musgo", "Folhas embaladas pelo vento, pássaros ao longe e um lugar para Tomesi."]}}</script>
+  <link rel="stylesheet" href="style.css"><script type="application/json" id="site-i18n">{"language": "Idioma", "pause": "Pausa", "animate": "Animar", "pauseLabel": "Pausar as animações", "animateLabel": "Ativar as animações", "scene": "Captura do jogo: {name}", "greeting": "Tomesi está feliz em ver você.", "download": "Baixar na App Store", "clearing": "A mesa espera por você debaixo da cerejeira. As pétalas coletadas fazem seu jardim crescer.", "veranda": "Chá, um bonsai e um pequeno companheiro: crie seu cantinho preferido na frente da casa.", "moss": "Folhas embaladas pelo vento, pássaros ao longe e um lugar para Tomesi.", "mascot": "Tomesi com o seu quimono florido", "places": {"clearing": ["A clareira", "A mesa espera por você debaixo da cerejeira. As pétalas coletadas fazem seu jardim crescer."], "pond": ["O lago", "As carpas koi nadam devagar. Os elementos que você acrescenta ao lago atraem novos visitantes."], "veranda": ["A casa", "Chá, um bonsai e um pequeno companheiro: crie seu cantinho preferido na frente da casa."], "moss": ["O bosque", "Folhas embaladas pelo vento, pássaros ao longe e um lugar para Tomesi."]}}</script>
 <script defer src="config.js"></script><script defer src="site.js"></script>
 <link rel="alternate" hreflang="fr" href="index.html">
 <link rel="alternate" hreflang="en" href="en.html">
@@ -59,11 +59,10 @@
       <div class="place-picker" role="group" aria-label="Escolher uma vista do jardim">
         <button data-place="clearing" aria-pressed="false"><span>01</span> A clareira <span aria-hidden="true">↗</span></button>
         <button data-place="pond" aria-pressed="true"><span>02</span> O lago <span aria-hidden="true">↗</span></button>
-        <button data-place="veranda" aria-pressed="false"><span>03</span> A varanda <span aria-hidden="true">↗</span></button>
-        <button data-place="moss" aria-pressed="false"><span>04</span> O musgo <span aria-hidden="true">↗</span></button>
+        <button data-place="veranda" aria-pressed="false"><span>03</span> A casa <span aria-hidden="true">↗</span></button>
+        <button data-place="moss" aria-pressed="false"><span>04</span> O bosque <span aria-hidden="true">↗</span></button>
       </div>
       <p class="place-description" id="place-description" aria-live="polite">As carpas koi nadam devagar. Os elementos que você acrescenta ao lago atraem novos visitantes.</p>
-      <p class="small-note">Manhã, entardecer ou luar: escolha a luz para sua pausa.</p>
     </div>
     <figure class="garden-preview"><a id="place-full" href="assets/images/pond.webp" target="_blank" rel="noopener" aria-label="Ver a captura do jardim em tamanho real"><img id="place-image" src="assets/images/pond.webp" alt="Três carpas koi nadam livremente no grande lago do jogo." width="780" height="1688" loading="lazy"></a><figcaption>Captura do jogo em desenvolvimento <span aria-hidden="true">↗</span></figcaption>
     </figure>
@@ -73,16 +72,16 @@
   <div class="section-heading"><div><p class="eyebrow">O SIMPLES PRAZER DE JOGAR</p><h2>Uma mesa.<br>Dezesseis formas de relaxar.</h2></div><p>Dos jogos de paciência de sempre aos pequenos jogos de inspiração japonesa, escolha o que combina com seu dia. Cada vitória faz o jardim florescer.</p></div>
   <div class="game-spread">
     <article><a class="game-image" href="assets/images/klondike.webp" target="_blank" rel="noopener" aria-label="Ampliar a captura de Klondike"><img src="assets/images/klondike.webp" alt="Uma partida real de Klondike em Tomesi Garden" width="780" height="1688" loading="lazy"></a><div class="game-caption"><span>01 / PACIÊNCIA</span><h3>O prazer de uma carta bem colocada.</h3><p>Klondike, FreeCell, Spider, Yukon… Os clássicos encontraram um novo jardim.</p></div></article>
-    <article><a class="game-image" href="assets/images/mahjong.webp" target="_blank" rel="noopener" aria-label="Ampliar a captura de Mahjong"><img src="assets/images/mahjong.webp" alt="As peças de Mahjong solitário no jogo" width="780" height="1688" loading="lazy"></a><div class="game-caption"><span>02 / O MAHJONG</span><h3>Um par de cada vez.</h3><p>Observe os padrões, libere as peças e deixe os pensamentos descansar.</p></div></article>
+    <article><a class="game-image" href="assets/images/mahjong.webp" target="_blank" rel="noopener" aria-label="Ampliar a captura de Mahjong"><img src="assets/images/mahjong.webp" alt="As peças de Mahjong Paciência no jogo" width="780" height="1688" loading="lazy"></a><div class="game-caption"><span>02 / O MAHJONG</span><h3>Um par de cada vez.</h3><p>Observe os padrões, libere as peças e deixe os pensamentos descansar.</p></div></article>
     <article><a class="game-image" href="assets/images/enso.webp" target="_blank" rel="noopener" aria-label="Ampliar a captura de Ensō"><img src="assets/images/enso.webp" alt="Ensō e as suas peças de cerâmica" width="780" height="1688" loading="lazy"></a><div class="game-caption"><span>03 / PAUSAS JAPONESAS</span><h3>Outro ritmo para descobrir.</h3><p>Ensō, Tsukimi, Koi Michi… Pequenos enigmas para variar um pouco.</p></div></article>
   </div>
-  <div class="collection"><p><strong>Quatro jogos gratuitos, para sempre.</strong> Klondike, Mahjong solitário, Pirâmide e Ensō.</p><p>A Coleção reúne mais doze jogos em uma compra única. Sem assinatura, sem anúncios.</p></div>
+  <div class="collection"><p><strong>Quatro jogos gratuitos, para sempre.</strong> Klondike, Mahjong Paciência, Pirâmide e Ensō.</p><p>A Coleção reúne mais doze jogos em uma compra única. Sem assinatura, sem anúncios.</p></div>
 </section>
 <section class="tomesi-section section" id="tomesi">
   <div class="wrap tomesi-grid">
     <div class="mascot-stage"><div class="ensocircle" aria-hidden="true"></div><button class="mascot-button big-mascot" data-greet aria-label="Cumprimentar Tomesi e vê-lo sorrir"><canvas class="mascot" width="560" height="650" data-mascot="wardrobe" role="img" aria-label="Tomesi, a mascote com roupa de jardim"></canvas></button><p class="hand-note">Toque nele para dar um oi.</p></div>
     <div><p class="eyebrow">O MESMO TOMESI, UM NOVO REFÚGIO</p><h2>Que bom<br>ver você de novo.</h2><p>Você já conhece a pequena silhueta verde dele. Aqui, Tomesi veste o quimono, se acomoda ao seu lado e acompanha você por todos os cantos do jardim. Na água, ele vai no seu barquinho.</p><p>Você também pode escolher novas roupas para ele com as pétalas que coletar.</p>
-      <div class="outfit-picker" role="group" aria-label="Escolher a roupa de Tomesi"><button data-outfit="tomesi" aria-pressed="true">Quimono florido</button><button data-outfit="tomesi_gardener" aria-pressed="false">Jardineiro</button><button data-outfit="tomesi_moon" aria-pressed="false">Luar</button></div>
+      <div class="outfit-picker" role="group" aria-label="Escolher a roupa de Tomesi"><button data-outfit="tomesi" aria-pressed="true">Quimono primaveril</button><button data-outfit="tomesi_gardener" aria-pressed="false">Jardineiro</button><button data-outfit="tomesi_moon" aria-pressed="false">Luar</button></div>
       <p class="small-note">Prévia interativa das animações do jogo.</p><a class="text-link" href="https://tomesi.com/">Descobrir o universo Tomesi <span aria-hidden="true">↗</span></a>
     </div>
   </div>
@@ -93,7 +92,7 @@
     <details><summary>Quando vou poder jogar?</summary><p>Tomesi Garden chega em breve ao iPhone e iPad. O link para baixar será adicionado aqui assim que estiver disponível.</p></details>
     <details><summary>Vai ter anúncios?</summary><p>Não. Nem antes de uma partida, nem depois de uma vitória. O jardim continua sendo um lugar tranquilo.</p></details>
     <details><summary>Preciso de internet ou de uma conta?</summary><p>As partidas e o jardim funcionam offline e sem conta. É preciso ter conexão para baixar o app e fazer ou restaurar uma compra na App Store.</p></details>
-    <details><summary>Como consigo os objetos e as roupas?</summary><p>As partidas permitem coletar pétalas, que você pode usar na loja do jardim para escolher decorações, companheiros, roupas e estilos de cartas.</p></details>
+    <details><summary>Como consigo os objetos e as roupas?</summary><p>As partidas permitem coletar pétalas, que você pode usar na barraca do jardim para escolher decorações, companheiros, roupas e estilos de cartas.</p></details>
     <details><summary>Posso decorar o jardim livremente?</summary><p>Sim. Mova seus objetos para os espaços adequados: o chão, a água ou a varanda. O inventário indica os lugares possíveis. Assim, plantas, jogos de chá e pequenos companheiros também podem ficar na frente da casa.</p></details>
     <details><summary>É possível reduzir as animações?</summary><p>Sim, o jogo tem um modo de movimento reduzido. Neste site, o botão Pausa interrompe as animações; a preferência do seu dispositivo também é respeitada.</p></details>
   </div>

@@ -11,7 +11,7 @@
   <meta property="og:type" content="website"><meta property="og:locale" content="de_DE">
   <meta property="og:image" content="assets/images/moss.webp">
   <link rel="icon" href="assets/images/tomesi-mark.png">
-  <link rel="stylesheet" href="style.css"><script type="application/json" id="site-i18n">{"language": "Sprache", "pause": "Pause", "animate": "Animieren", "pauseLabel": "Animationen pausieren", "animateLabel": "Animationen aktivieren", "scene": "Spielaufnahme: {name}", "greeting": "Tomesi freut sich, dich zu sehen.", "download": "Im App Store laden", "clearing": "Unter dem Kirschbaum wartet der Tisch auf dich. Gesammelte Blütenblätter lassen deinen Garten wachsen.", "veranda": "Tee, ein Bonsai, ein kleiner Begleiter: Gestalte deinen Lieblingsplatz vor dem Haus.", "moss": "Blätter im Wind, Vögel in der Ferne und ein Platz für Tomesi.", "mascot": "Tomesi im geblümten Kimono", "places": {"clearing": ["Die Lichtung", "Unter dem Kirschbaum wartet der Tisch auf dich. Gesammelte Blütenblätter lassen deinen Garten wachsen."], "pond": ["Der Teich", "Kois ziehen langsam ihre Bahnen. Die Gestaltung des Teichs lockt neue Besucher an."], "veranda": ["Die Veranda", "Tee, ein Bonsai, ein kleiner Begleiter: Gestalte deinen Lieblingsplatz vor dem Haus."], "moss": ["Das Moos", "Blätter im Wind, Vögel in der Ferne und ein Platz für Tomesi."]}}</script>
+  <link rel="stylesheet" href="style.css"><script type="application/json" id="site-i18n">{"language": "Sprache", "pause": "Pause", "animate": "Animieren", "pauseLabel": "Animationen pausieren", "animateLabel": "Animationen aktivieren", "scene": "Spielaufnahme: {name}", "greeting": "Tomesi freut sich, dich zu sehen.", "download": "Im App Store laden", "clearing": "Unter dem Kirschbaum wartet der Tisch auf dich. Gesammelte Blütenblätter lassen deinen Garten wachsen.", "veranda": "Tee, ein Bonsai, ein kleiner Begleiter: Gestalte deinen Lieblingsplatz vor dem Haus.", "moss": "Blätter im Wind, Vögel in der Ferne und ein Platz für Tomesi.", "mascot": "Tomesi im geblümten Kimono", "places": {"clearing": ["Die Lichtung", "Unter dem Kirschbaum wartet der Tisch auf dich. Gesammelte Blütenblätter lassen deinen Garten wachsen."], "pond": ["Der Teich", "Kois ziehen langsam ihre Bahnen. Die Gestaltung des Teichs lockt neue Besucher an."], "veranda": ["Das Haus", "Tee, ein Bonsai, ein kleiner Begleiter: Gestalte deinen Lieblingsplatz vor dem Haus."], "moss": ["Das Wäldchen", "Blätter im Wind, Vögel in der Ferne und ein Platz für Tomesi."]}}</script>
 <script defer src="config.js"></script><script defer src="site.js"></script>
 <link rel="alternate" hreflang="fr" href="index.html">
 <link rel="alternate" hreflang="en" href="en.html">
@@ -59,11 +59,10 @@
       <div class="place-picker" role="group" aria-label="Eine Gartenansicht wählen">
         <button data-place="clearing" aria-pressed="false"><span>01</span> Die Lichtung <span aria-hidden="true">↗</span></button>
         <button data-place="pond" aria-pressed="true"><span>02</span> Der Teich <span aria-hidden="true">↗</span></button>
-        <button data-place="veranda" aria-pressed="false"><span>03</span> Die Veranda <span aria-hidden="true">↗</span></button>
-        <button data-place="moss" aria-pressed="false"><span>04</span> Das Moos <span aria-hidden="true">↗</span></button>
+        <button data-place="veranda" aria-pressed="false"><span>03</span> Das Haus <span aria-hidden="true">↗</span></button>
+        <button data-place="moss" aria-pressed="false"><span>04</span> Das Wäldchen <span aria-hidden="true">↗</span></button>
       </div>
       <p class="place-description" id="place-description" aria-live="polite">Kois ziehen langsam ihre Bahnen. Die Gestaltung des Teichs lockt neue Besucher an.</p>
-      <p class="small-note">Morgen, Dämmerung oder Mondlicht: Wähle das Licht für deine Auszeit.</p>
     </div>
     <figure class="garden-preview"><a id="place-full" href="assets/images/pond.webp" target="_blank" rel="noopener" aria-label="Gartenaufnahme in voller Größe ansehen"><img id="place-image" src="assets/images/pond.webp" alt="Drei Kois schwimmen frei im großen Teich des Spiels." width="780" height="1688" loading="lazy"></a><figcaption>Aufnahme aus der Entwicklungsversion <span aria-hidden="true">↗</span></figcaption>
     </figure>
@@ -82,7 +81,7 @@
   <div class="wrap tomesi-grid">
     <div class="mascot-stage"><div class="ensocircle" aria-hidden="true"></div><button class="mascot-button big-mascot" data-greet aria-label="Tomesi begrüßen und ihn lächeln sehen"><canvas class="mascot" width="560" height="650" data-mascot="wardrobe" role="img" aria-label="Tomesi, das Maskottchen in Gartenkleidung"></canvas></button><p class="hand-note">Tippe ihn an, um Hallo zu sagen.</p></div>
     <div><p class="eyebrow">DERSELBE TOMESI, EIN NEUER RÜCKZUGSORT</p><h2>Er freut sich,<br>dich wiederzusehen.</h2><p>Du kennst seine kleine grüne Silhouette. Hier zieht Tomesi seinen Kimono an, macht es sich neben dir gemütlich und begleitet dich durch den Garten. Auf dem Wasser nimmt er sein kleines Boot.</p><p>Mit gesammelten Blütenblättern kannst du auch neue Outfits für ihn wählen.</p>
-      <div class="outfit-picker" role="group" aria-label="Tomesis Outfit wählen"><button data-outfit="tomesi" aria-pressed="true">Geblümter Kimono</button><button data-outfit="tomesi_gardener" aria-pressed="false">Gärtner</button><button data-outfit="tomesi_moon" aria-pressed="false">Mondlicht</button></div>
+      <div class="outfit-picker" role="group" aria-label="Tomesis Outfit wählen"><button data-outfit="tomesi" aria-pressed="true">Kimono im Frühling</button><button data-outfit="tomesi_gardener" aria-pressed="false">Gärtner</button><button data-outfit="tomesi_moon" aria-pressed="false">Mondlicht</button></div>
       <p class="small-note">Interaktive Vorschau der Spielfiguren.</p><a class="text-link" href="https://tomesi.com/">Die Welt von Tomesi entdecken <span aria-hidden="true">↗</span></a>
     </div>
   </div>
@@ -93,7 +92,7 @@
     <details><summary>Wann kann ich spielen?</summary><p>Tomesi Garden erscheint bald für iPhone und iPad. Sobald das Spiel verfügbar ist, findest du hier den Downloadlink.</p></details>
     <details><summary>Wird es Werbung geben?</summary><p>Nein. Weder vor einer Partie noch nach einem Sieg. Der Garten bleibt ein ruhiger Ort.</p></details>
     <details><summary>Brauche ich Internet oder ein Konto?</summary><p>Die Spiele und der Garten funktionieren offline und ohne Konto. Eine Internetverbindung brauchst du nur, um die App zu laden und im App Store etwas zu kaufen oder einen Kauf wiederherzustellen.</p></details>
-    <details><summary>Wie bekomme ich Dekorationen und Outfits?</summary><p>Beim Spielen sammelst du Blütenblätter. Im Gartenladen kannst du sie für Dekorationen, Begleiter, Outfits und Kartenstile verwenden.</p></details>
+    <details><summary>Wie bekomme ich Dekorationen und Outfits?</summary><p>Beim Spielen sammelst du Blütenblätter. Am Gartenstand kannst du sie für Dekorationen, Begleiter, Outfits und Kartenstile verwenden.</p></details>
     <details><summary>Kann ich den Garten frei gestalten?</summary><p>Ja. Verschiebe deine Dekorationen an passende Stellen: auf den Boden, ins Wasser oder auf die Veranda. Das Inventar zeigt die möglichen Plätze. So finden Pflanzen, Teegeschirr und kleine Begleiter auch vor dem Haus ihren Platz.</p></details>
     <details><summary>Kann ich die Animationen reduzieren?</summary><p>Ja, das Spiel bietet einen Modus mit reduzierten Bewegungen. Auf dieser Website stoppt die Pausentaste die Animationen; die Einstellung deines Geräts wird ebenfalls berücksichtigt.</p></details>
   </div>

@@ -11,7 +11,7 @@
   <meta property="og:type" content="website"><meta property="og:locale" content="pl_PL">
   <meta property="og:image" content="assets/images/moss.webp">
   <link rel="icon" href="assets/images/tomesi-mark.png">
-  <link rel="stylesheet" href="style.css"><script type="application/json" id="site-i18n">{"language": "Język", "pause": "Pauza", "animate": "Odtwórz", "pauseLabel": "Wstrzymaj animacje", "animateLabel": "Włącz animacje", "scene": "Zrzut ekranu z gry: {name}", "greeting": "Tomesi cieszy się na Twój widok.", "download": "Pobierz w App Store", "clearing": "Pod wiśnią czeka na Ciebie stolik. Zebrane płatki pomagają Twojemu ogrodowi rosnąć.", "veranda": "Herbata, bonsai, mały przyjaciel: stwórz swój ulubiony zakątek przed domem.", "moss": "Liście kołyszące się na wietrze, ptaki w oddali i miejsce dla Tomesi.", "mascot": "Tomesi w kwiecistym kimonie", "places": {"clearing": ["Polana", "Pod wiśnią czeka na Ciebie stolik. Zebrane płatki pomagają Twojemu ogrodowi rosnąć."], "pond": ["Staw", "Karpie koi pływają powoli. Dekoracje stawu przyciągają nowych gości."], "veranda": ["Weranda", "Herbata, bonsai, mały przyjaciel: stwórz swój ulubiony zakątek przed domem."], "moss": ["Mech", "Liście kołyszące się na wietrze, ptaki w oddali i miejsce dla Tomesi."]}}</script>
+  <link rel="stylesheet" href="style.css"><script type="application/json" id="site-i18n">{"language": "Język", "pause": "Pauza", "animate": "Odtwórz", "pauseLabel": "Wstrzymaj animacje", "animateLabel": "Włącz animacje", "scene": "Zrzut ekranu z gry: {name}", "greeting": "Tomesi cieszy się na Twój widok.", "download": "Pobierz w App Store", "clearing": "Pod wiśnią czeka na Ciebie stolik. Zebrane płatki pomagają Twojemu ogrodowi rosnąć.", "veranda": "Herbata, bonsai, mały przyjaciel: stwórz swój ulubiony zakątek przed domem.", "moss": "Liście kołyszące się na wietrze, ptaki w oddali i miejsce dla Tomesi.", "mascot": "Tomesi w kwiecistym kimonie", "places": {"clearing": ["Polana", "Pod wiśnią czeka na Ciebie stolik. Zebrane płatki pomagają Twojemu ogrodowi rosnąć."], "pond": ["Staw", "Karpie koi pływają powoli. Dekoracje stawu przyciągają nowych gości."], "veranda": ["Dom", "Herbata, bonsai, mały przyjaciel: stwórz swój ulubiony zakątek przed domem."], "moss": ["Zagajnik", "Liście kołyszące się na wietrze, ptaki w oddali i miejsce dla Tomesi."]}}</script>
 <script defer src="config.js"></script><script defer src="site.js"></script>
 <link rel="alternate" hreflang="fr" href="index.html">
 <link rel="alternate" hreflang="en" href="en.html">
@@ -59,11 +59,10 @@
       <div class="place-picker" role="group" aria-label="Wybierz widok ogrodu">
         <button data-place="clearing" aria-pressed="false"><span>01</span> Polana <span aria-hidden="true">↗</span></button>
         <button data-place="pond" aria-pressed="true"><span>02</span> Staw <span aria-hidden="true">↗</span></button>
-        <button data-place="veranda" aria-pressed="false"><span>03</span> Weranda <span aria-hidden="true">↗</span></button>
-        <button data-place="moss" aria-pressed="false"><span>04</span> Mech <span aria-hidden="true">↗</span></button>
+        <button data-place="veranda" aria-pressed="false"><span>03</span> Dom <span aria-hidden="true">↗</span></button>
+        <button data-place="moss" aria-pressed="false"><span>04</span> Zagajnik <span aria-hidden="true">↗</span></button>
       </div>
       <p class="place-description" id="place-description" aria-live="polite">Karpie koi pływają powoli. Dekoracje stawu przyciągają nowych gości.</p>
-      <p class="small-note">Poranek, zmierzch lub światło księżyca: wybierz oświetlenie na chwilę odpoczynku.</p>
     </div>
     <figure class="garden-preview"><a id="place-full" href="assets/images/pond.webp" target="_blank" rel="noopener" aria-label="Zobacz obraz ogrodu w pełnym rozmiarze"><img id="place-image" src="assets/images/pond.webp" alt="Trzy karpie koi swobodnie pływają w dużym stawie w grze." width="780" height="1688" loading="lazy"></a><figcaption>Zrzut ekranu z gry w trakcie tworzenia <span aria-hidden="true">↗</span></figcaption>
     </figure>
@@ -82,7 +81,7 @@
   <div class="wrap tomesi-grid">
     <div class="mascot-stage"><div class="ensocircle" aria-hidden="true"></div><button class="mascot-button big-mascot" data-greet aria-label="Przywitaj się z Tomesi i zobacz jego uśmiech"><canvas class="mascot" width="560" height="650" data-mascot="wardrobe" role="img" aria-label="Tomesi, maskotka w ogrodowym stroju"></canvas></button><p class="hand-note">Dotknij go, aby się przywitać.</p></div>
     <div><p class="eyebrow">TEN SAM TOMESI, NOWA OAZA</p><h2>Cieszy się,<br>że znów Cię widzi.</h2><p>Znasz już jego małą zieloną sylwetkę. Tutaj Tomesi zakłada kimono, siada obok Ciebie i towarzyszy Ci w każdym zakątku ogrodu. Po wodzie pływa swoją małą łódką.</p><p>Za zebrane płatki możesz też wybrać mu nowe stroje.</p>
-      <div class="outfit-picker" role="group" aria-label="Wybierz strój Tomesi"><button data-outfit="tomesi" aria-pressed="true">Kwieciste kimono</button><button data-outfit="tomesi_gardener" aria-pressed="false">Ogrodnik</button><button data-outfit="tomesi_moon" aria-pressed="false">Blask księżyca</button></div>
+      <div class="outfit-picker" role="group" aria-label="Wybierz strój Tomesi"><button data-outfit="tomesi" aria-pressed="true">Wiosenne kimono</button><button data-outfit="tomesi_gardener" aria-pressed="false">Ogrodnik</button><button data-outfit="tomesi_moon" aria-pressed="false">Blask księżyca</button></div>
       <p class="small-note">Interaktywny podgląd animacji postaci z gry.</p><a class="text-link" href="https://tomesi.com/">Odkryj świat Tomesi <span aria-hidden="true">↗</span></a>
     </div>
   </div>

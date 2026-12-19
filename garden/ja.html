@@ -11,7 +11,7 @@
   <meta property="og:type" content="website"><meta property="og:locale" content="ja_JP">
   <meta property="og:image" content="assets/images/moss.webp">
   <link rel="icon" href="assets/images/tomesi-mark.png">
-  <link rel="stylesheet" href="style.css"><script type="application/json" id="site-i18n">{"language": "言語", "pause": "一時停止", "animate": "再生", "pauseLabel": "アニメーションを一時停止する", "animateLabel": "アニメーションを再生する", "scene": "ゲーム画面：{name}", "greeting": "Tomesiはあなたに会えてうれしそうです。", "download": "App Storeでダウンロード", "clearing": "桜の木の下で、卓が待っています。集めた花びらで、庭を育てましょう。", "veranda": "お茶、盆栽、小さな仲間。家の前に、お気に入りの場所をつくりましょう。", "moss": "風に揺れる葉、遠くを飛ぶ鳥、そしてTomesiの居場所。", "mascot": "花柄の着物を着たTomesi", "places": {"clearing": ["広場", "桜の木の下で、卓が待っています。集めた花びらで、庭を育てましょう。"], "pond": ["池", "鯉がゆったり泳ぐ池。飾りを増やすと、新しい仲間も訪れます。"], "veranda": ["縁側", "お茶、盆栽、小さな仲間。家の前に、お気に入りの場所をつくりましょう。"], "moss": ["苔の庭", "風に揺れる葉、遠くを飛ぶ鳥、そしてTomesiの居場所。"]}}</script>
+  <link rel="stylesheet" href="style.css"><script type="application/json" id="site-i18n">{"language": "言語", "pause": "一時停止", "animate": "再生", "pauseLabel": "アニメーションを一時停止する", "animateLabel": "アニメーションを再生する", "scene": "ゲーム画面：{name}", "greeting": "Tomesiはあなたに会えてうれしそうです。", "download": "App Storeでダウンロード", "clearing": "桜の木の下で、卓が待っています。集めた花びらで、庭を育てましょう。", "veranda": "お茶、盆栽、小さな仲間。家の前に、お気に入りの場所をつくりましょう。", "moss": "風に揺れる葉、遠くを飛ぶ鳥、そしてTomesiの居場所。", "mascot": "花柄の着物を着たTomesi", "places": {"clearing": ["広場", "桜の木の下で、卓が待っています。集めた花びらで、庭を育てましょう。"], "pond": ["池", "鯉がゆったり泳ぐ池。飾りを増やすと、新しい仲間も訪れます。"], "veranda": ["家", "お茶、盆栽、小さな仲間。家の前に、お気に入りの場所をつくりましょう。"], "moss": ["木立", "風に揺れる葉、遠くを飛ぶ鳥、そしてTomesiの居場所。"]}}</script>
 <script defer src="config.js"></script><script defer src="site.js"></script>
 <link rel="alternate" hreflang="fr" href="index.html">
 <link rel="alternate" hreflang="en" href="en.html">
@@ -43,7 +43,7 @@
     <h1>ひと遊び。<br>ひとひら。<br><span>あなたの庭。</span></h1>
     <p class="intro">カードを並べ、牌を合わせ、ゆっくり流れる時間を。気ままに遊んだあとは、Tomesiと一緒に自分だけの安らぎの庭をつくりましょう。</p>
     <div class="cta-row"><a class="button" href="#jardin">庭に入る <span aria-hidden="true">↗</span></a><span class="availability" data-release>近日登場<br><strong>iPhone・iPad</strong></span></div>
-    <p class="quiet-promise">広告なし · 自分のペースで · オフライン対応</p>
+    <p class="quiet-promise">広告なし・自分のペースで・オフライン対応</p>
     <div class="hello"><p>小さな仲間と。<br><span>自分だけの庭で。</span></p></div>
   </div>
   <figure class="hero-art">
@@ -59,11 +59,10 @@
       <div class="place-picker" role="group" aria-label="庭の風景を選ぶ">
         <button data-place="clearing" aria-pressed="false"><span>01</span> 広場 <span aria-hidden="true">↗</span></button>
         <button data-place="pond" aria-pressed="true"><span>02</span> 池 <span aria-hidden="true">↗</span></button>
-        <button data-place="veranda" aria-pressed="false"><span>03</span> 縁側 <span aria-hidden="true">↗</span></button>
-        <button data-place="moss" aria-pressed="false"><span>04</span> 苔の庭 <span aria-hidden="true">↗</span></button>
+        <button data-place="veranda" aria-pressed="false"><span>03</span> 家 <span aria-hidden="true">↗</span></button>
+        <button data-place="moss" aria-pressed="false"><span>04</span> 木立 <span aria-hidden="true">↗</span></button>
       </div>
       <p class="place-description" id="place-description" aria-live="polite">鯉がゆったり泳ぐ池。飾りを増やすと、新しい仲間も訪れます。</p>
-      <p class="small-note">朝、夕暮れ、月明かり。ひと休みに似合う光を選びましょう。</p>
     </div>
     <figure class="garden-preview"><a id="place-full" href="assets/images/pond.webp" target="_blank" rel="noopener" aria-label="庭のスクリーンショットを拡大する"><img id="place-image" src="assets/images/pond.webp" alt="ゲーム内の大きな池を、三匹の鯉が自由に泳ぐ様子。" width="780" height="1688" loading="lazy"></a><figcaption>開発中のゲーム画面 <span aria-hidden="true">↗</span></figcaption>
     </figure>
@@ -82,7 +81,7 @@
   <div class="wrap tomesi-grid">
     <div class="mascot-stage"><div class="ensocircle" aria-hidden="true"></div><button class="mascot-button big-mascot" data-greet aria-label="Tomesiに挨拶して笑顔を見る"><canvas class="mascot" width="560" height="650" data-mascot="wardrobe" role="img" aria-label="庭の装いをしたマスコット、Tomesi"></canvas></button><p class="hand-note">タップして挨拶しましょう。</p></div>
     <div><p class="eyebrow">いつものTomesiと、新しい居場所へ</p><h2>また会えて<br>うれしい。</h2><p>見覚えのある、小さな緑のシルエット。ここではTomesiが着物に着替え、あなたのそばで庭のあちこちを一緒に楽しみます。水の上では、小さな舟に乗って。</p><p>集めた花びらで、新しい衣装も選んであげましょう。</p>
-      <div class="outfit-picker" role="group" aria-label="Tomesiの衣装を選ぶ"><button data-outfit="tomesi" aria-pressed="true">花柄の着物</button><button data-outfit="tomesi_gardener" aria-pressed="false">庭師</button><button data-outfit="tomesi_moon" aria-pressed="false">月明かり</button></div>
+      <div class="outfit-picker" role="group" aria-label="Tomesiの衣装を選ぶ"><button data-outfit="tomesi" aria-pressed="true">春の着物</button><button data-outfit="tomesi_gardener" aria-pressed="false">庭師</button><button data-outfit="tomesi_moon" aria-pressed="false">月明かり</button></div>
       <p class="small-note">ゲーム内のスプライトを試せるプレビュー。</p><a class="text-link" href="https://tomesi.com/">Tomesiの世界へ <span aria-hidden="true">↗</span></a>
     </div>
   </div>

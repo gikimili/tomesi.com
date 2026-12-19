@@ -11,7 +11,7 @@
   <meta property="og:type" content="website"><meta property="og:locale" content="es_ES">
   <meta property="og:image" content="assets/images/moss.webp">
   <link rel="icon" href="assets/images/tomesi-mark.png">
-  <link rel="stylesheet" href="style.css"><script type="application/json" id="site-i18n">{"language": "Idioma", "pause": "Pausa", "animate": "Animar", "pauseLabel": "Pausar las animaciones", "animateLabel": "Activar las animaciones", "scene": "Captura del juego: {name}", "greeting": "Tomesi se alegra de verte.", "download": "Descargar en el App Store", "clearing": "La mesa te espera bajo el cerezo. Los pétalos que recoges hacen crecer tu jardín.", "veranda": "Té, un bonsái y un pequeño compañero: crea tu rincón favorito delante de la casa.", "moss": "Hojas que se mecen con el viento, pájaros a lo lejos y un sitio para Tomesi.", "mascot": "Tomesi con su kimono de flores", "places": {"clearing": ["El claro", "La mesa te espera bajo el cerezo. Los pétalos que recoges hacen crecer tu jardín."], "pond": ["El estanque", "Los koi nadan despacio. Los elementos que añades al estanque atraen a nuevos visitantes."], "veranda": ["La veranda", "Té, un bonsái y un pequeño compañero: crea tu rincón favorito delante de la casa."], "moss": ["El musgo", "Hojas que se mecen con el viento, pájaros a lo lejos y un sitio para Tomesi."]}}</script>
+  <link rel="stylesheet" href="style.css"><script type="application/json" id="site-i18n">{"language": "Idioma", "pause": "Pausa", "animate": "Animar", "pauseLabel": "Pausar las animaciones", "animateLabel": "Activar las animaciones", "scene": "Captura del juego: {name}", "greeting": "Tomesi se alegra de verte.", "download": "Descargar en el App Store", "clearing": "La mesa te espera bajo el cerezo. Los pétalos que recoges hacen crecer tu jardín.", "veranda": "Té, un bonsái y un pequeño compañero: crea tu rincón favorito delante de la casa.", "moss": "Hojas que se mecen con el viento, pájaros a lo lejos y un sitio para Tomesi.", "mascot": "Tomesi con su kimono de flores", "places": {"clearing": ["El claro", "La mesa te espera bajo el cerezo. Los pétalos que recoges hacen crecer tu jardín."], "pond": ["El estanque", "Los koi nadan despacio. Los elementos que añades al estanque atraen a nuevos visitantes."], "veranda": ["La casa", "Té, un bonsái y un pequeño compañero: crea tu rincón favorito delante de la casa."], "moss": ["La arboleda", "Hojas que se mecen con el viento, pájaros a lo lejos y un sitio para Tomesi."]}}</script>
 <script defer src="config.js"></script><script defer src="site.js"></script>
 <link rel="alternate" hreflang="fr" href="index.html">
 <link rel="alternate" hreflang="en" href="en.html">
@@ -59,11 +59,10 @@
       <div class="place-picker" role="group" aria-label="Elegir una vista del jardín">
         <button data-place="clearing" aria-pressed="false"><span>01</span> El claro <span aria-hidden="true">↗</span></button>
         <button data-place="pond" aria-pressed="true"><span>02</span> El estanque <span aria-hidden="true">↗</span></button>
-        <button data-place="veranda" aria-pressed="false"><span>03</span> La veranda <span aria-hidden="true">↗</span></button>
-        <button data-place="moss" aria-pressed="false"><span>04</span> El musgo <span aria-hidden="true">↗</span></button>
+        <button data-place="veranda" aria-pressed="false"><span>03</span> La casa <span aria-hidden="true">↗</span></button>
+        <button data-place="moss" aria-pressed="false"><span>04</span> La arboleda <span aria-hidden="true">↗</span></button>
       </div>
       <p class="place-description" id="place-description" aria-live="polite">Los koi nadan despacio. Los elementos que añades al estanque atraen a nuevos visitantes.</p>
-      <p class="small-note">Mañana, atardecer o luz de luna: elige la luz para tu momento de calma.</p>
     </div>
     <figure class="garden-preview"><a id="place-full" href="assets/images/pond.webp" target="_blank" rel="noopener" aria-label="Ver la captura del jardín a tamaño completo"><img id="place-image" src="assets/images/pond.webp" alt="Tres koi nadan libremente en el gran estanque del juego." width="780" height="1688" loading="lazy"></a><figcaption>Captura del juego en desarrollo <span aria-hidden="true">↗</span></figcaption>
     </figure>
@@ -82,7 +81,7 @@
   <div class="wrap tomesi-grid">
     <div class="mascot-stage"><div class="ensocircle" aria-hidden="true"></div><button class="mascot-button big-mascot" data-greet aria-label="Saludar a Tomesi y verlo sonreír"><canvas class="mascot" width="560" height="650" data-mascot="wardrobe" role="img" aria-label="Tomesi, la mascota con ropa de jardín"></canvas></button><p class="hand-note">Tócalo para saludarlo.</p></div>
     <div><p class="eyebrow">EL MISMO TOMESI, UN NUEVO REFUGIO</p><h2>Se alegra<br>de volver a verte.</h2><p>Ya conoces su pequeña silueta verde. Aquí, Tomesi se pone el kimono, se acomoda a tu lado y te acompaña por todos los rincones del jardín. En el agua, se sube a su pequeña barca.</p><p>También puedes elegirle nuevos atuendos con los pétalos que recojas.</p>
-      <div class="outfit-picker" role="group" aria-label="Elegir el atuendo de Tomesi"><button data-outfit="tomesi" aria-pressed="true">Kimono de flores</button><button data-outfit="tomesi_gardener" aria-pressed="false">Jardinero</button><button data-outfit="tomesi_moon" aria-pressed="false">Luz de luna</button></div>
+      <div class="outfit-picker" role="group" aria-label="Elegir el atuendo de Tomesi"><button data-outfit="tomesi" aria-pressed="true">Kimono primaveral</button><button data-outfit="tomesi_gardener" aria-pressed="false">Jardinero</button><button data-outfit="tomesi_moon" aria-pressed="false">Luz de luna</button></div>
       <p class="small-note">Vista interactiva de las animaciones del juego.</p><a class="text-link" href="https://tomesi.com/">Descubrir el universo Tomesi <span aria-hidden="true">↗</span></a>
     </div>
   </div>
@@ -93,7 +92,7 @@
     <details><summary>¿Cuándo se podrá jugar?</summary><p>Tomesi Garden llegará pronto a iPhone y iPad. Añadiremos aquí el enlace de descarga en cuanto esté disponible.</p></details>
     <details><summary>¿Habrá publicidad?</summary><p>No. Ni antes de una partida ni después de una victoria. El jardín seguirá siendo un lugar tranquilo.</p></details>
     <details><summary>¿Necesito conexión o una cuenta?</summary><p>Las partidas y el jardín funcionan sin conexión y sin cuenta. Necesitarás conexión para descargar la app y realizar o restaurar una compra en el App Store.</p></details>
-    <details><summary>¿Cómo se consiguen los objetos y atuendos?</summary><p>Al jugar recoges pétalos que puedes usar en la tienda del jardín para elegir decoraciones, compañeros, atuendos y estilos de cartas.</p></details>
+    <details><summary>¿Cómo se consiguen los objetos y atuendos?</summary><p>Al jugar recoges pétalos que puedes usar en el puesto del jardín para elegir decoraciones, compañeros, atuendos y estilos de cartas.</p></details>
     <details><summary>¿Puedo decorar el jardín libremente?</summary><p>Sí. Mueve tus objetos a los espacios adecuados: el suelo, el agua o la veranda. El inventario indica dónde puede ir cada uno. Así, las plantas, los juegos de té y los pequeños compañeros pueden encontrar su sitio delante de la casa.</p></details>
     <details><summary>¿Se pueden reducir las animaciones?</summary><p>Sí, el juego ofrece un modo de movimiento reducido. En esta web, el botón Pausa detiene las animaciones; también se respeta la preferencia de tu dispositivo.</p></details>
   </div>
